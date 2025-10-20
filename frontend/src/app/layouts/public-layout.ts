@@ -8,7 +8,7 @@ import { FormsModule } from '@angular/forms';
   standalone: true,
   imports: [RouterOutlet, RouterLink, CommonModule, FormsModule],
   templateUrl: './public-layout.html',
-  styleUrls: ['../app.scss'] // ✅ reutiliza los estilos de app
+  styleUrls: ['../app.scss'] 
 })
 export class PublicLayoutComponent {
   contacto = { nombre: '', correo: '', mensaje: '' };

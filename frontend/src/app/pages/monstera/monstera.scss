@@ -101,7 +101,7 @@
 }
 
 .monit-card {
-  background: #fdfdfd; /* gris muy claro, no blanco puro */
+  background: #fdfdfd; /* gris muy claro*/
   border-radius: 16px;
   padding: 28px;
   box-shadow: 0 4px 12px rgba(0,0,0,0.04); /* sombra suave */
@@ -169,7 +169,6 @@
   &.offline { background: #c87b5f; }
 }
 
-/* Botón secundario (ya no se usa en historial, pero lo dejamos por si) */
 .btn-riego-2 {
   background: #859b82;
   color: #fff;

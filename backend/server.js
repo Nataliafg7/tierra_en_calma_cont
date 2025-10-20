@@ -228,6 +228,8 @@ const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
   console.log(`Servidor backend corriendo en http://localhost:${PORT}`);
   console.log(`Intentando conectar con Oracle: ${dbConfig.connectString}`);
+  console.log("Variables de entorno detectadas:");
+
 });
 
 // ======================= MANEJO GLOBAL DE ERRORES =======================
