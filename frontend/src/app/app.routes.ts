@@ -10,10 +10,10 @@ import { LoginComponent } from './pages/login/login';
 
 // Páginas privadas
 import { MisPlantasComponent } from './pages/mis-plantas/mis-plantas';
-import { RegistrarPlantasComponent } from './pages/registrar-plantas/registrar-plantas'; // ✅ agrega esto
+import { RegistrarPlantasComponent } from './pages/registrar-plantas/registrar-plantas'; 
 
 export const routes: Routes = [
-  // 🌿 Layout público (antes de iniciar sesión)
+  // Layout público (antes de iniciar sesión)
   {
     path: '',
     component: PublicLayoutComponent,
@@ -23,14 +23,14 @@ export const routes: Routes = [
     ]
   },
 
-  // 🌱 Layout privado (después del login)
+  // Layout privado (después del login)
   {
     path: '',
     component: PrivateLayoutComponent,
     children: [
       { path: 'mis-plantas', component: MisPlantasComponent },
       { path: 'registrar-plantas', component: RegistrarPlantasComponent },
-      { path: 'monstera', component: MonsteraComponent } // 👈 NUEVA RUTA
+      { path: 'monstera', component: MonsteraComponent } 
     ]
   },
 

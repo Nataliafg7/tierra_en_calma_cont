@@ -7,7 +7,7 @@ import { CommonModule } from '@angular/common';
   standalone: true,
   imports: [CommonModule, RouterLink],
   templateUrl: './header-privado.html',
-  styleUrls: ['./header-privado.scss'] // 🔹 nuevo archivo con estilos propios
+  styleUrls: ['./header-privado.scss'] 
 })
 export class HeaderPrivadoComponent {
 
@@ -15,7 +15,7 @@ export class HeaderPrivadoComponent {
 
   cerrarSesion() {
     localStorage.removeItem('usuario');
-    alert('👋 Has cerrado sesión correctamente.');
+    alert('Has cerrado sesión correctamente.');
     this.router.navigate(['/login']);
   }
 }

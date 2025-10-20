@@ -26,7 +26,7 @@ export class MonsteraComponent implements OnInit, OnDestroy, AfterViewInit {
 
   // === Historial de riego ===
   historialRiego: RiegoHistorial[] = [];
-  historial: string[] = [];   // datos crudos desde backend
+  historial: string[] = [];  
 
   // === Registrar cuidados ===
   nuevoCuidado = { fecha: '', tipo: '', detalles: '' };
